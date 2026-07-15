@@ -2,7 +2,6 @@
 
 **PlotNest** is a full-stack web application designed to simplify real estate plot management. It provides a seamless platform for buyers, sellers, dealers, and admins to interact, manage plot listings, handle inquiries, and facilitate transactions in the real estate and construction industry.
 
-🔗 **Live Demo**: [https://plotnest.vercel.app](https://plotnest.vercel.app)
 
 ---
 
@@ -180,5 +179,9 @@ git push origin feature-name
 6. **Create a Pull Request**
 
 ---
+<img width="1917" height="1070" alt="Screenshot 2026-07-15 111402" src="https://github.com/user-attachments/assets/0854eb9b-7148-498c-94ea-eff27647a0f2" />
+<img width="1917" height="1068" alt="Screenshot 2026-07-15 111410" src="https://github.com/user-attachments/assets/5d5b5d60-93b7-4d17-9435-a480143dc7b2" />
+<img width="1917" height="1078" alt="Screenshot 2026-07-15 111433" src="https://github.com/user-attachments/assets/ec1b0394-81a9-40b0-add1-7122726c2f80" />
+<img width="1917" height="1077" alt="Screenshot 2026-07-15 111536" src="https://github.com/user-attachments/assets/05c299e5-94c6-4d22-8c5f-d5c509a7bd4a" />
 
 ⭐ If you find this project helpful, please consider giving it a star on GitHub!
